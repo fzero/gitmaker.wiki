@@ -31,3 +31,11 @@ h3. But I run Windows!
 My condolences.
 
 Seriously though, this will probably work on "Cygwin":http://www.cygwin.com. If it doesn't and you can fix it, please send me a patch! :-)
+
+h2. License
+
+Hey, it's on GitHub. Anyone can see, anyone can fork, anyone can modify. Just to formalize this stuff, Gitmaker is under the "Artistic License 2.0":http://www.opensource.org/licenses/artistic-license-2.0.php - not only to piss off Richard Stallman fans, but also because the GPL v3 is ridiculously restrictive and paranoid. So no soup for you, Stallmann. It's probably a good thing too, since we know soup and beards don't mix very well.
+
+h2. Contact
+
+If you really want, you can "follow me on Twitter":http://twitter.com/fzero. Beware: I write both in english and portuguese.
